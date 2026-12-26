@@ -19,7 +19,7 @@ Hello, I'm the one who can be called a developer or a quadrilingual or language-
 
 ***
 
-- Short-term goals ( 26. 11. 1 - 26. 11. 30 )
+- Short-term goals ( 26. 12. 1 - 26. 12. 31 )
 
 ~~Nothing right now~~
 
